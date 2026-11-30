@@ -15,11 +15,11 @@
             "id": 20976138,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T17:05:12Z",
-            "open_issues": 39,
+            "last_commit": "2026-11-30T13:03:09Z",
+            "open_issues": 40,
             "owner": "official-stockfish",
             "repo": "Stockfish",
-            "stars": 17539,
+            "stars": 17560,
             "topics": [
               "chess",
               "chess-engine",
@@ -43,10 +43,10 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2026-11-23T07:16:16Z",
-            "open_issues": 284,
+            "open_issues": 287,
             "owner": "LeelaChessZero",
             "repo": "lc0",
-            "stars": 3299,
+            "stars": 3303,
             "topics": [
               "alphazero",
               "alphazero-inspired",
@@ -227,10 +227,10 @@
             "language": "TypeScript",
             "license": "BSD-2-Clause",
             "last_commit": "2026-08-11T11:07:54Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "jhlywa",
             "repo": "chess.js",
-            "stars": 4467,
+            "stars": 4468,
             "topics": [
               "chess"
             ]
@@ -255,11 +255,11 @@
             "id": 3507455,
             "language": "Scala",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T12:47:09Z",
-            "open_issues": 1306,
+            "last_commit": "2026-11-30T21:10:09Z",
+            "open_issues": 1299,
             "owner": "lichess-org",
             "repo": "lila",
-            "stars": 19042,
+            "stars": 19050,
             "topics": [
               "chess",
               "free-software",
@@ -282,18 +282,19 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication",
+            "description": "A chess library with move generation and validation, PGN reading and writing, Polyglot opening book probing, Syzygy and ChessTB endgame tablebase probing, and UCI/XBoard engine communication",
             "homepage": "https://python-chess.readthedocs.io/en/latest/",
             "id": 6054289,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T13:34:38Z",
+            "last_commit": "2026-11-29T21:21:16Z",
             "open_issues": 11,
             "owner": "niklasf",
             "repo": "python-chess",
-            "stars": 2912,
+            "stars": 2913,
             "topics": [
               "chess",
+              "chesstb",
               "epd",
               "fen",
               "gaviota",
@@ -322,7 +323,7 @@
             "open_issues": 63,
             "owner": "Zeta36",
             "repo": "chess-alpha-zero",
-            "stars": 2229,
+            "stars": 2230,
             "topics": [
               "alphago-zero",
               "chess",
@@ -639,7 +640,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:12:18.237Z",
+    "last_updated": "2026-11-30T21:41:27.947Z",
     "original_repository_info": {
       "archived": false,
       "description": ":trophy: Awesome-Chess! :key: :lock: are you a chess player or chess enthusiast? ⭐",

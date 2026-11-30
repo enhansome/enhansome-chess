@@ -38,8 +38,8 @@ A curated list of assets available on the Internet related to the Western chess.
 
 ## Chess engines
 
-* [Stockfish Chess Repo](https://github.com/official-stockfish/Stockfish) ⭐ 17,539 | 🐛 39 | 🌐 C++ | 📅 2026-11-29 - UCI chess engine. Repo on GitHub.
-* [Leela Chess Zero](https://github.com/LeelaChessZero/lc0) ⭐ 3,299 | 🐛 284 | 🌐 C++ | 📅 2026-11-23 - A free, open-source, and neural network-based chess engine and distributed computing project.
+* [Stockfish Chess Repo](https://github.com/official-stockfish/Stockfish) ⭐ 17,560 | 🐛 40 | 🌐 C++ | 📅 2026-11-30 - UCI chess engine. Repo on GitHub.
+* [Leela Chess Zero](https://github.com/LeelaChessZero/lc0) ⭐ 3,303 | 🐛 287 | 🌐 C++ | 📅 2026-11-23 - A free, open-source, and neural network-based chess engine and distributed computing project.
 * [Caissa](https://github.com/Witek902/Caissa) ⭐ 122 | 🐛 8 | 🌐 C++ | 📅 2026-11-21 - A strong, UCI command-line chess engine, written from scratch in C++ in development since early 2021. Optimized for regular chess, FRC (Fischer Random Chess) and DFRC (Double Fischer Random Chess).
 * [Stockfish Chess](https://stockfishchess.org/) - Strong open source chess engine.
 * [Fritz](https://fritz.chessbase.com/) - A German chess program originally developed for ChessBase by Frans Morsch based on his Quest program, ported to DOS, and then Windows by Mathias Feist.
@@ -53,7 +53,7 @@ A curated list of assets available on the Internet related to the Western chess.
 
 ## Books
 
-* [official-stockfish/books](https://github.com/official-stockfish/books) ⭐ 192 | 🐛 5 | 🌐 Python | 📅 2026-11-14 - Chess books used to develop Stockfish.
+* [official-stockfish/books](https://github.com/official-stockfish/books) ⭐ 193 | 🐛 5 | 🌐 Python | 📅 2026-11-14 - Chess books used to develop Stockfish.
 * [Chess Strategy](http://www.gutenberg.org/cache/epub/5614/pg5614-images.html) - The Project Gutenberg EBook of Chess Strategy, by Edward Lasker.
 
 ## Organizations
@@ -92,16 +92,16 @@ International:
 
 ## Move's validations
 
-* [chess.js](https://github.com/jhlywa/chess.js) ⭐ 4,467 | 🐛 54 | 🌐 TypeScript | 📅 2026-08-11 - A JavaScript chess library for chess move generation/validation, piece placement/movement, and check/checkmate/draw detection.
+* [chess.js](https://github.com/jhlywa/chess.js) ⭐ 4,468 | 🐛 55 | 🌐 TypeScript | 📅 2026-08-11 - A JavaScript chess library for chess move generation/validation, piece placement/movement, and check/checkmate/draw detection.
 * [node-chess](https://www.npmjs.com/package/chess) - An algebraic notation driven chess engine that can validate board position and produce a list of viable moves (notated).
 
 ## Projects
 
 Repos
 
-* [Lila](https://github.com/ornicar/lila) ⭐ 19,042 | 🐛 1,306 | 🌐 Scala | 📅 2026-11-29 - A free online chess game server focused on realtime gameplay and ease of use.
-* [python-chess](https://github.com/niklasf/python-chess) ⭐ 2,912 | 🐛 11 | 🌐 Python | 📅 2026-11-29 - A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication.
-* [Chess Alpha Zero](https://github.com/Zeta36/chess-alpha-zero) ⭐ 2,229 | 🐛 63 | 🌐 Jupyter Notebook | 📅 2023-03-24 - Chess reinforcement learning by AlphaGo Zero methods.
+* [Lila](https://github.com/ornicar/lila) ⭐ 19,050 | 🐛 1,299 | 🌐 Scala | 📅 2026-11-30 - A free online chess game server focused on realtime gameplay and ease of use.
+* [python-chess](https://github.com/niklasf/python-chess) ⭐ 2,913 | 🐛 11 | 🌐 Python | 📅 2026-11-29 - A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication.
+* [Chess Alpha Zero](https://github.com/Zeta36/chess-alpha-zero) ⭐ 2,230 | 🐛 63 | 🌐 Jupyter Notebook | 📅 2023-03-24 - Chess reinforcement learning by AlphaGo Zero methods.
 * [Lichobile](https://github.com/veloce/lichobile) ⚠️ Archived - Lichess.org mobile application.
 * [Game Server](https://github.com/jzyong/game-server) ⭐ 1,227 | 🐛 40 | 🌐 Java | 📅 2025-12-19 - Distributed Java game server, including cluster management server, gateway server, hall server, game logic server, background monitoring server and a running web version of fishing. State machine, behavior tree, A\* pathfinding, navigation mesh and other AI tools.
 * [PyChess](https://github.com/pychess/pychess) ⭐ 820 | 🐛 86 | 🌐 Python | 📅 2026-11-27 - A chess client for Linux/Windows.
@@ -251,4 +251,4 @@ See [Code of Conduct](CODE-OF-CONDUCT.md).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
